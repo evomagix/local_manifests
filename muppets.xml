@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="muppets" fetch="https://github.com" />
+  <project name="TheMuppets/proprietary_vendor_google_blazer" path="vendor/google/blazer" remote="muppets" revision="lineage-24.0" />
+</manifest>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <project path="device/google/blazer" remote="github" name="LineageOS/android_device_google_blazer" />
+  <project path="device/google/muzel" remote="github" name="LineageOS/android_device_google_muzel" />
+  <project path="device/google/laguna" remote="github" name="LineageOS/android_device_google_laguna" />
+  <project path="device/google/muzel-kernels" remote="github" name="LineageOS/android_device_google_muzel-kernels" />
+</manifest>
