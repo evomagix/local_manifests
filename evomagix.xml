@@ -88,4 +88,5 @@
 
   <remove-project name="LineageOS/android_vendor_lineage" />
   <project path="vendor/lineage" name="android_vendor_lineage" remote="evomagix" revision="17" />
+  <project path="vendor/extra" name="android_vendor_extra" remote="evomagix" revision="17" />
 </manifest>
