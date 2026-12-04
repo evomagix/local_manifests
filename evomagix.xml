@@ -89,4 +89,8 @@
   <remove-project name="LineageOS/android_vendor_lineage" />
   <project path="vendor/lineage" name="android_vendor_lineage" remote="evomagix" revision="17" />
   <project path="vendor/extra" name="android_vendor_extra" remote="evomagix" revision="17" />
+      <!-- OmniJaws (Clima) -->
+  <project path="packages/services/OmniJaws" name="android_packages_services_OmniJaws" remote="evomagix" revision="17" />
+    <!-- LMOFreeform (Ventanas flotantes) -->
+  <project path="packages/apps/LMOFreeform" name="android_packages_apps_LMOFreeform" remote="evomagix" revision="17" />
 </manifest>
