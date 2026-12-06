@@ -99,4 +99,8 @@
   <!-- Reemplazo de system/sepolicy -->
   <remove-project name="LineageOS/android_system_sepolicy" />
   <project path="system/sepolicy" name="evomagix/android_lineage_system_sepolicy" remote="github" revision="17" />
+  
+  <!-- Árbol de dispositivo y vendor propios para blazer -->
+  <project path="device/google/muzel" name="evomagix/android_device_google_muzel" remote="github" revision="17" />
+  <project path="vendor/google/blazer" name="evomagix/proprietary_vendor_google_blazer" remote="github" revision="17" />
 </manifest>
