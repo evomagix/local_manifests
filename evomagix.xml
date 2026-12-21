@@ -8,6 +8,9 @@
   <remove-project name="LineageOS/android_bionic" />
   <project path="bionic" name="android_bionic" remote="evomagix" revision="17" />
 
+  <remove-project name="LineageOS/android_bootable_recovery" />
+  <project path="bootable/recovery" name="android_bootable_recovery" remote="evomagix" revision="17" />
+
   <remove-project name="platform/build/release" />
   <project path="build/release" name="android_build_release" remote="evomagix" revision="17" />
 
