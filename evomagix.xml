@@ -92,6 +92,9 @@
   <remove-project name="LineageOS/android_packages_apps_Updater" />
   <project path="packages/apps/Updater" name="android_packages_apps_Updater" remote="evomagix" revision="17" />
 
+  <remove-project name="LineageOS/android_packages_apps_WallpaperPicker2" />
+  <project path="packages/apps/WallpaperPicker2" name="android_packages_apps_WallpaperPicker2" remote="evomagix" revision="17" />
+
   <remove-project name="LineageOS/android_packages_inputmethods_LatinIME" />
   <project path="packages/inputmethods/LatinIME" name="android_packages_inputmethods_LatinIME" remote="evomagix" revision="17" />
 
@@ -116,6 +119,17 @@
   
   <!-- LMOFreeform (Ventanas flotantes) -->
   <project path="packages/apps/LMOFreeform" name="android_packages_apps_LMOFreeform" remote="evomagix" revision="17" />
+
+  <!-- CustomOS: ThemeStore, OmniStyle, FaceUnlock, GameSpace & SystemUIClocks -->
+  <project path="packages/apps/ThemeStore" name="android_packages_apps_ThemeStore" remote="evomagix" revision="17" />
+  <project path="packages/apps/OmniStyle" name="android_packages_apps_OmniStyle" remote="evomagix" revision="17" />
+  <project path="packages/apps/FaceUnlock" name="android_packages_apps_FaceUnlock" remote="evomagix" revision="17" />
+  <project path="packages/apps/GameSpace" name="android_packages_apps_GameSpace" remote="evomagix" revision="17" />
+  <project path="packages/apps/SystemUIClocks" name="android_packages_apps_SystemUIClocks" remote="evomagix" revision="17" />
+
+  <!-- Basic Call Recorder (BCR) & MistOS ThemeIcons -->
+  <project path="vendor/bcr" name="android_vendor_bcr" remote="evomagix" revision="17" />
+  <project path="vendor/google/overlays/ThemeIcons" name="android_vendor_google_overlays_ThemeIcons" remote="evomagix" revision="17" />
   
   <!-- Reemplazo de system/sepolicy -->
   <remove-project name="LineageOS/android_system_sepolicy" />
