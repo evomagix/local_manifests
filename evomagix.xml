@@ -126,8 +126,9 @@
   <!-- LMOFreeform (Ventanas flotantes) -->
   <project path="packages/apps/LMOFreeform" name="android_packages_apps_LMOFreeform" remote="evomagix" revision="17" />
 
-  <!-- CustomOS: CustomSettings, ThemeStore, OmniStyle, FaceUnlock, GameSpace & SystemUIClocks -->
+  <!-- CustomOS: CustomSettings, Mahout, ThemeStore, OmniStyle, FaceUnlock, GameSpace & SystemUIClocks -->
   <project path="packages/apps/CustomSettings" name="android_packages_apps_CustomSettings" remote="evomagix" revision="17" />
+  <project path="packages/apps/Mahout" name="android_packages_apps_Mahout" remote="evomagix" revision="17" />
   <project path="packages/apps/ThemeStore" name="android_packages_apps_ThemeStore" remote="evomagix" revision="17" />
   <project path="packages/apps/OmniStyle" name="android_packages_apps_OmniStyle" remote="evomagix" revision="17" />
   <project path="packages/apps/FaceUnlock" name="android_packages_apps_FaceUnlock" remote="evomagix" revision="17" />
