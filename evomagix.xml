@@ -136,6 +136,11 @@
   <project path="packages/apps/CustomMail" name="android_packages_apps_CustomMail" remote="evomagix" revision="17" />
   <project path="packages/apps/CustomContacts" name="android_packages_apps_CustomContacts" remote="evomagix" revision="17" />
   <project path="packages/apps/CustomDialer" name="android_packages_apps_CustomDialer" remote="evomagix" revision="17" />
+  <project path="packages/apps/CustomCalendar" name="android_packages_apps_CustomCalendar" remote="evomagix" revision="17" />
+  <project path="packages/apps/CustomGallery" name="android_packages_apps_CustomGallery" remote="evomagix" revision="17" />
+  <project path="packages/apps/CustomMusic" name="android_packages_apps_CustomMusic" remote="evomagix" revision="17" />
+  <project path="packages/apps/CustomMessages" name="android_packages_apps_CustomMessages" remote="evomagix" revision="17" />
+  <project path="packages/apps/CustomIME" name="android_packages_apps_CustomIME" remote="evomagix" revision="17" />
   <project path="packages/apps/Mahout" name="android_packages_apps_Mahout" remote="evomagix" revision="17" />
   <project path="packages/apps/ThemeStore" name="android_packages_apps_ThemeStore" remote="evomagix" revision="17" />
   <project path="packages/apps/OmniStyle" name="android_packages_apps_OmniStyle" remote="evomagix" revision="17" />
