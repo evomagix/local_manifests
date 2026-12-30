@@ -126,9 +126,14 @@
   <!-- LMOFreeform (Ventanas flotantes) -->
   <project path="packages/apps/LMOFreeform" name="android_packages_apps_LMOFreeform" remote="evomagix" revision="17" />
 
-  <!-- CustomOS: CustomSettings, CustomFiles, Mahout, ThemeStore, OmniStyle, FaceUnlock, GameSpace & SystemUIClocks -->
+  <!-- CustomOS Expressive Suite & Core Apps -->
   <project path="packages/apps/CustomSettings" name="android_packages_apps_CustomSettings" remote="evomagix" revision="17" />
   <project path="packages/apps/CustomFiles" name="android_packages_apps_CustomFiles" remote="evomagix" revision="17" />
+  <project path="packages/apps/CustomCalc" name="android_packages_apps_CustomCalc" remote="evomagix" revision="17" />
+  <project path="packages/apps/CustomClock" name="android_packages_apps_CustomClock" remote="evomagix" revision="17" />
+  <project path="packages/apps/CustomRecorder" name="android_packages_apps_CustomRecorder" remote="evomagix" revision="17" />
+  <project path="packages/apps/CustomNotes" name="android_packages_apps_CustomNotes" remote="evomagix" revision="17" />
+  <project path="packages/apps/CustomMail" name="android_packages_apps_CustomMail" remote="evomagix" revision="17" />
   <project path="packages/apps/Mahout" name="android_packages_apps_Mahout" remote="evomagix" revision="17" />
   <project path="packages/apps/ThemeStore" name="android_packages_apps_ThemeStore" remote="evomagix" revision="17" />
   <project path="packages/apps/OmniStyle" name="android_packages_apps_OmniStyle" remote="evomagix" revision="17" />
