@@ -141,6 +141,7 @@
   <project path="packages/apps/CustomMusic" name="android_packages_apps_CustomMusic" remote="evomagix" revision="17" />
   <project path="packages/apps/CustomMessages" name="android_packages_apps_CustomMessages" remote="evomagix" revision="17" />
   <project path="packages/apps/CustomIME" name="android_packages_apps_CustomIME" remote="evomagix" revision="17" />
+  <project path="packages/apps/CustomUpdater" name="android_packages_apps_CustomUpdater" remote="evomagix" revision="17" />
   <project path="packages/apps/Mahout" name="android_packages_apps_Mahout" remote="evomagix" revision="17" />
   <project path="packages/apps/ThemeStore" name="android_packages_apps_ThemeStore" remote="evomagix" revision="17" />
   <project path="packages/apps/OmniStyle" name="android_packages_apps_OmniStyle" remote="evomagix" revision="17" />
