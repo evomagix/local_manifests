@@ -134,6 +134,8 @@
   <project path="packages/apps/CustomRecorder" name="android_packages_apps_CustomRecorder" remote="evomagix" revision="17" />
   <project path="packages/apps/CustomNotes" name="android_packages_apps_CustomNotes" remote="evomagix" revision="17" />
   <project path="packages/apps/CustomMail" name="android_packages_apps_CustomMail" remote="evomagix" revision="17" />
+  <project path="packages/apps/CustomContacts" name="android_packages_apps_CustomContacts" remote="evomagix" revision="17" />
+  <project path="packages/apps/CustomDialer" name="android_packages_apps_CustomDialer" remote="evomagix" revision="17" />
   <project path="packages/apps/Mahout" name="android_packages_apps_Mahout" remote="evomagix" revision="17" />
   <project path="packages/apps/ThemeStore" name="android_packages_apps_ThemeStore" remote="evomagix" revision="17" />
   <project path="packages/apps/OmniStyle" name="android_packages_apps_OmniStyle" remote="evomagix" revision="17" />
